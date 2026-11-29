@@ -2,7 +2,7 @@
 // bailleurs actifs, pas encore des AO/AMI formels. Synchronisé automatiquement (routine
 // quotidienne). Faits publics uniquement, résumés factuels.
 const SIGNAUX_META = {
-  derniereMiseAJour: '2026-11-27',
+  derniereMiseAJour: '2026-11-29',
   modeMiseAJour: 'automatique (routine quotidienne 7h)'
 };
 
@@ -906,5 +906,35 @@ const SIGNAUX = [
     dateAnnonce: '2026-11-27',
     resume: "Le Soleil rapporte que la loi de finances initiale 2026 consacre, dans le cadre du PRES, 633,7 Md FCFA à 44 projets prioritaires couvrant notamment les infrastructures, l'énergie, l'agriculture et la santé : grand transfert d'eau DIAL-GTE (137 Md FCFA, sur une enveloppe de 148 Md FCFA pour le ministère de l'Hydraulique), électrification rurale (252 Md FCFA), routes, ligne ferroviaire Dakar-Kidira et construction de 35 centres de santé ; le financement s'appuie sur la mobilisation fiscale et des montages innovants type PPP plutôt que sur l'endettement classique.",
     lien: 'https://lesoleil.sn/actualites/economie/plan-de-redressement-economique-633-milliards-f-cfa-mobilises-pour-44-projets-denvergure/'
+  },
+  {
+    id: 'sig_ci_bad_cimeci_cimenterie_bas_carbone_2026',
+    titre: "Côte d'Ivoire : la BAD finance un complexe cimentier bas carbone de CIMECI à Attingué",
+    bailleurOuSource: 'Groupe de la Banque africaine de développement (BAD)',
+    pays: "Côte d'Ivoire",
+    secteur: "Matériaux de construction / industrie cimentière — construction d'une unité industrielle (génie civil lié)",
+    dateAnnonce: '2026-11-18',
+    resume: "La BAD a approuvé un financement de 20 millions d'euros (~12 milliards FCFA) en faveur de CIMECI (filiale du groupe YESHI) pour un complexe cimentier à faible empreinte carbone à Attingué, au nord d'Abidjan, utilisant la technologie LC3 (calcaire + argile calcinée) : une unité d'argile calcinée (~0,35 Mt/an) et une unité de broyage (~0,5 Mt/an), afin de réduire la dépendance au clinker importé. La construction du complexe généra des travaux de génie civil industriel à suivre.",
+    lien: 'https://globalcement.com/news/21513-african-development-bank-approves-20m-for-low-carbon-cement-complex-in-cote-d-ivoire'
+  },
+  {
+    id: 'sig_ci_paysbas_amuga_mobilite_lagunaire_ebrie_2026',
+    titre: "Côte d'Ivoire : les Pays-Bas financent la mobilité sur la lagune Ébrié à Abidjan (AMUGA)",
+    bailleurOuSource: 'Invest International (Pays-Bas)',
+    pays: "Côte d'Ivoire",
+    secteur: "Infrastructures de transport lagunaire / VRD maritime — dragage, balisage, gares lagunaires, chantiers navals",
+    dateAnnonce: '2026-11-19',
+    resume: "Un don d'environ 27 millions d'euros a été signé en faveur de l'AMUGA pour l'aménagement des voies navigables de la lagune Ébrié (dragage, balisage des chenaux, assistance technique), dans le cadre du Projet de mobilité urbaine lagunaire d'Abidjan (PMULEA) qui comporte 5 composantes dont la construction de 13 gares modernes et 2 chantiers navals ; les Pays-Bas ont aussi confirmé la prolongation de leur enveloppe de coopération de 300 millions d'euros.",
+    lien: 'https://www.koaci.com/article/2026/11/19/cote-divoire/politique/cote-divoire-les-pays-bas-debloquent-27-millions-deuros-pour-transformer-la-mobilite-sur-la-lagune-ebrie_202822.html'
+  },
+  {
+    id: 'sig_bad_afd_partenariat_2026_2031',
+    titre: "La BAD et l'AFD renouvellent leur partenariat de cofinancement infrastructures pour 2026-2031",
+    bailleurOuSource: 'BAD / AFD',
+    pays: "Zone régionale Afrique (dont Sénégal, Côte d'Ivoire, Mauritanie, Bénin, Togo, Gambie, Cap-Vert)",
+    secteur: "Infrastructures énergétiques, transport, eau/assainissement, connectivité régionale",
+    dateAnnonce: '2026-11-10',
+    resume: "En marge du Forum de Paris sur la Paix, la BAD et l'AFD ont signé le 10 novembre 2026 un protocole d'accord 2026-2031 prolongeant leur partenariat de cofinancement (17 projets dans 14 pays africains depuis 2021), avec pour priorités déclarées la transition énergétique, le transport, l'eau/assainissement et la connectivité régionale ; aucun montant global n'a été communiqué pour ce nouveau protocole.",
+    lien: 'https://www.afd.fr/en/press-releases/african-development-bank-group-and-agence-francaise-de-developpement-renew'
   }
 ];
