@@ -2,11 +2,31 @@
 // bailleurs actifs, pas encore des AO/AMI formels. Synchronisé automatiquement (routine
 // quotidienne). Faits publics uniquement, résumés factuels.
 const SIGNAUX_META = {
-  derniereMiseAJour: '2026-11-29',
+  derniereMiseAJour: '2026-11-30',
   modeMiseAJour: 'automatique (routine quotidienne 7h)'
 };
 
 const SIGNAUX = [
+  {
+    id: 'sig_ci_autoroute_port_bouet_jacqueville_relance_2026',
+    titre: "Côte d'Ivoire : relance de la réflexion sur une autoroute directe Port-Bouët–Jacqueville avec franchissement du canal de Vridi",
+    bailleurOuSource: "Déclaration du Premier ministre Robert Beugré Mambé — relayée par Koaci",
+    pays: "Côte d'Ivoire",
+    secteur: 'Infrastructure routière — autoroute et futur ouvrage de franchissement',
+    dateAnnonce: '2026-11-07',
+    resume: "Le Premier ministre ivoirien a publiquement relancé la réflexion sur un projet d'autoroute à plusieurs voies reliant directement Port-Bouët à Jacqueville, nécessitant un franchissement du canal de Vridi, présenté comme devant s'inscrire à terme dans la future rocade Y4 de contournement d'Abidjan ; stade de réflexion politique, aucun financement ni bailleur identifié à ce jour.",
+    lien: 'https://www.koaci.com/article/2026/11/07/cote-divoire/societe/cote-divoire-le-projet-dautoroute-qui-relie-directement-port-bouet-a-jacqueville-va-t-il-enfin-se-realiser_202371.html'
+  },
+  {
+    id: 'sig_bae_lancement_afreximbank_appo_2026',
+    titre: "Lancement officiel de la Banque Africaine de l'Énergie (capital 5 Md$), présidée par le ministre ivoirien des Mines/Pétrole/Énergie",
+    bailleurOuSource: 'Afreximbank et APPO (18 pays membres)',
+    pays: "Panafricain / Côte d'Ivoire",
+    secteur: "Financement énergie — nouveau bailleur potentiel pour des projets énergie-construction dans la zone",
+    dateAnnonce: '2026-10-31',
+    resume: "Afreximbank et l'APPO ont officiellement lancé la Banque Africaine de l'Énergie, dotée d'un capital autorisé de 5 milliards USD (première tranche de 500 M$, siège à Abuja, démarrage opérationnel prévu le 4 janvier 2027), avec la présidence tournante de l'assemblée générale confiée au ministre ivoirien des Mines, du Pétrole et de l'Énergie — nouvelle institution de financement à surveiller pour de futurs projets énergie-construction dans la zone.",
+    lien: 'https://lanouvelletribune.info/2026/10/la-banque-africaine-de-lenergie-est-officiellement-lancee-par-afreximbank-et-lappo/'
+  },
   {
     id: 'sig_senegal_plf2027_grands_chantiers_ziguinchor_bargny_ndayane',
     titre: "Sénégal : le projet de loi de finances 2027 annonce un second pont de Ziguinchor, la route Bargny-Sendou-Ndayane, un programme national d'éclairage public et 12 nouveaux lycées",
