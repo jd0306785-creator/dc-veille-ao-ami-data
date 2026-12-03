@@ -2,11 +2,21 @@
 // bailleurs actifs, pas encore des AO/AMI formels. Synchronisé automatiquement (routine
 // quotidienne). Faits publics uniquement, résumés factuels.
 const SIGNAUX_META = {
-  derniereMiseAJour: '2026-11-30',
+  derniereMiseAJour: '2026-12-03',
   modeMiseAJour: 'automatique (routine quotidienne 7h)'
 };
 
 const SIGNAUX = [
+  {
+    id: 'sig_ci_eaif_deg_solaire_tongon_2026',
+    titre: "Côte d'Ivoire : 27,8 milliards FCFA (42,4 M€) mobilisés pour la centrale solaire de Tongon (52 MWc, région du Poro)",
+    bailleurOuSource: 'EAIF (géré par Ninety One) et DEG (filiale de KfW), avec garantie de l\'Union européenne — presse : Koaci',
+    pays: "Côte d'Ivoire",
+    secteur: 'Génie civil / énergie — construction d\'une centrale solaire photovoltaïque',
+    dateAnnonce: '2026-11-20',
+    resume: "Les accords de financement de la centrale solaire de Tongon (52 MWc, promoteur Tongon Solaire SAS), couvrant l'intégralité du besoin sur 18 ans, ont été signés le 20 novembre 2026 à Abidjan ; travaux lancés le 23 octobre 2026, mise en service visée mi-2028.",
+    lien: 'https://www.koaci.com/article/2026/11/22/cote-divoire/economie/cote-divoire-energies-renouvelables-278-milliards-fcfa-mobilises-pour-une-centrale-solaire-de-52-mwc-a-tongon_202900.html'
+  },
   {
     id: 'sig_ci_autoroute_port_bouet_jacqueville_relance_2026',
     titre: "Côte d'Ivoire : relance de la réflexion sur une autoroute directe Port-Bouët–Jacqueville avec franchissement du canal de Vridi",
