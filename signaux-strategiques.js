@@ -2,7 +2,7 @@
 // bailleurs actifs, pas encore des AO/AMI formels. Synchronisé automatiquement (routine
 // quotidienne). Faits publics uniquement, résumés factuels.
 const SIGNAUX_META = {
-  derniereMiseAJour: '2026-12-03',
+  derniereMiseAJour: '2026-12-04',
   modeMiseAJour: 'automatique (routine quotidienne 7h)'
 };
 
@@ -966,5 +966,15 @@ const SIGNAUX = [
     dateAnnonce: '2026-11-10',
     resume: "En marge du Forum de Paris sur la Paix, la BAD et l'AFD ont signé le 10 novembre 2026 un protocole d'accord 2026-2031 prolongeant leur partenariat de cofinancement (17 projets dans 14 pays africains depuis 2021), avec pour priorités déclarées la transition énergétique, le transport, l'eau/assainissement et la connectivité régionale ; aucun montant global n'a été communiqué pour ce nouveau protocole.",
     lien: 'https://www.afd.fr/en/press-releases/african-development-bank-group-and-agence-francaise-de-developpement-renew'
+  },
+  {
+    id: 'sig_senegal_comite_pilotage_infrastructures_maritimes_portuaires_2026',
+    titre: 'Sénégal : mise en place annoncée en décembre 2026 d\'un Comité de pilotage pour la stratégie de développement des infrastructures maritimes et portuaires',
+    bailleurOuSource: 'Primature du Sénégal (communiqué du Conseil des ministres du 25 novembre 2026)',
+    pays: 'Sénégal',
+    secteur: 'Génie civil / VRD — infrastructures maritimes et portuaires',
+    dateAnnonce: '2026-11-25',
+    resume: "Lors du Conseil des ministres du 25 novembre 2026, le Premier ministre a fait le point sur la mise en œuvre des décisions du Conseil interministériel spécial sur les infrastructures maritimes et portuaires et annoncé la mise en place, en décembre 2026, d'un Comité de pilotage chargé de suivre et coordonner les décisions du secteur, avant une soumission au Conseil des ministres avant la fin de l'année ; étape de gouvernance uniquement, aucun projet ni montant précis annoncé à ce stade.",
+    lien: 'https://www.ndarinfo.com/Le-communique-du-Conseil-des-ministres-du-mercredi-25-novembre-2026_a47335.html'
   }
 ];
