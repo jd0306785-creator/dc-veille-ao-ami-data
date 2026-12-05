@@ -2,7 +2,7 @@
 // bailleurs actifs, pas encore des AO/AMI formels. Synchronisé automatiquement (routine
 // quotidienne). Faits publics uniquement, résumés factuels.
 const SIGNAUX_META = {
-  derniereMiseAJour: '2026-12-04',
+  derniereMiseAJour: '2026-12-05',
   modeMiseAJour: 'automatique (routine quotidienne 7h)'
 };
 
@@ -976,5 +976,15 @@ const SIGNAUX = [
     dateAnnonce: '2026-11-25',
     resume: "Lors du Conseil des ministres du 25 novembre 2026, le Premier ministre a fait le point sur la mise en œuvre des décisions du Conseil interministériel spécial sur les infrastructures maritimes et portuaires et annoncé la mise en place, en décembre 2026, d'un Comité de pilotage chargé de suivre et coordonner les décisions du secteur, avant une soumission au Conseil des ministres avant la fin de l'année ; étape de gouvernance uniquement, aucun projet ni montant précis annoncé à ce stade.",
     lien: 'https://www.ndarinfo.com/Le-communique-du-Conseil-des-ministres-du-mercredi-25-novembre-2026_a47335.html'
+  },
+  {
+    id: 'sig_ci_saint_joseph_innoplaza_plateau_2026',
+    titre: "Côte d'Ivoire : l'Archidiocèse d'Abidjan signe un bail de 40 ans pour un complexe mixte de 13 milliards FCFA au Plateau (Saint-Joseph Innoplaza Center)",
+    bailleurOuSource: "Archidiocèse d'Abidjan et SCI Innoplaza Center (Innov Immobilier + MD Participations) — presse : Koaci, Fratmat",
+    pays: "Côte d'Ivoire",
+    secteur: 'Bâtiment — construction neuve, complexe mixte (bureaux, aparthôtel, galerie commerciale)',
+    dateAnnonce: '2026-11-18',
+    resume: "L'Archidiocèse d'Abidjan et la SCI Innoplaza Center ont signé le 18 novembre 2026 un bail emphytéotique de 40 ans sur un terrain de 27 000 m² au Plateau (près de l'Externat Saint-Paul) pour la construction d'un complexe mixte de 13 milliards FCFA (bureaux, aparthôtel de 85 unités, galerie commerciale) ; durée des travaux estimée à environ 2 ans, montage financier (fonds propres/crédit bancaire) non confirmé officiellement à ce stade.",
+    lien: 'https://www.koaci.com/index.php/article/2026/11/20/cote-divoire/societe/cote-divoire-leglise-catholique-signe-un-bail-avec-une-societe-pour-la-construction-dun-complexe-hotelier-sur-son-site-du-plateau_202834.html'
   }
 ];
