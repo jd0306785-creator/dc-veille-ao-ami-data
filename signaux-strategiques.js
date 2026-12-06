@@ -2,11 +2,21 @@
 // bailleurs actifs, pas encore des AO/AMI formels. Synchronisé automatiquement (routine
 // quotidienne). Faits publics uniquement, résumés factuels.
 const SIGNAUX_META = {
-  derniereMiseAJour: '2026-12-05',
+  derniereMiseAJour: '2026-12-06',
   modeMiseAJour: 'automatique (routine quotidienne 7h)'
 };
 
 const SIGNAUX = [
+  {
+    id: 'sig_ci_afd_mambo_vigiclimm2_dec2026',
+    titre: "Côte d'Ivoire : l'AFD mobilise ~60 Md FCFA (90 M€) pour les programmes MAMBO (mobilité urbaine) et VIGICLIMM 2 (résilience climatique)",
+    bailleurOuSource: 'Agence Française de Développement (AFD) — presse : Koaci, Sika Finance',
+    pays: "Côte d'Ivoire",
+    secteur: "Génie civil / VRD — mobilité urbaine (infrastructures de transport) et systèmes de prévision/alerte climatique",
+    dateAnnonce: '2026-12-03',
+    resume: "L'AFD a signé le 3 décembre 2026 à Abidjan deux conventions totalisant environ 90 M€ (~60 Md FCFA) : le programme MAMBO pour accélérer la mobilité urbaine, et VIGICLIMM 2 (32,8 Md FCFA) pour renforcer la prévision et l'alerte climatiques ; signal amont pour de futurs marchés de travaux liés à la mobilité urbaine à Abidjan, aucun AO identifié à ce stade.",
+    lien: 'https://www.koaci.com/article/2026/12/03/cote-divoire/economie/cote-divoire-60-milliards-fcfa-de-lafd-pour-accelerer-la-mobilite-urbaine-et-renforcer-la-securite-climatique_203298.html'
+  },
   {
     id: 'sig_ci_eaif_deg_solaire_tongon_2026',
     titre: "Côte d'Ivoire : 27,8 milliards FCFA (42,4 M€) mobilisés pour la centrale solaire de Tongon (52 MWc, région du Poro)",
