@@ -2,7 +2,7 @@
 // bailleurs actifs, pas encore des AO/AMI formels. Synchronisé automatiquement (routine
 // quotidienne). Faits publics uniquement, résumés factuels.
 const SIGNAUX_META = {
-  derniereMiseAJour: '2026-12-06',
+  derniereMiseAJour: '2026-12-09',
   modeMiseAJour: 'automatique (routine quotidienne 7h)'
 };
 
@@ -996,5 +996,25 @@ const SIGNAUX = [
     dateAnnonce: '2026-11-18',
     resume: "L'Archidiocèse d'Abidjan et la SCI Innoplaza Center ont signé le 18 novembre 2026 un bail emphytéotique de 40 ans sur un terrain de 27 000 m² au Plateau (près de l'Externat Saint-Paul) pour la construction d'un complexe mixte de 13 milliards FCFA (bureaux, aparthôtel de 85 unités, galerie commerciale) ; durée des travaux estimée à environ 2 ans, montage financier (fonds propres/crédit bancaire) non confirmé officiellement à ce stade.",
     lien: 'https://www.koaci.com/index.php/article/2026/11/20/cote-divoire/societe/cote-divoire-leglise-catholique-signe-un-bail-avec-une-societe-pour-la-construction-dun-complexe-hotelier-sur-son-site-du-plateau_202834.html'
+  },
+  {
+    id: 'sig_senegal_budget2026_infrastructures_adopte_7284md',
+    titre: "Sénégal : l'Assemblée nationale adopte le budget 2026 du ministère des Infrastructures (728,4 Md FCFA, 98% en investissement)",
+    bailleurOuSource: "Assemblée nationale du Sénégal — presse (APS, Le Soleil, Seneweb)",
+    pays: 'Sénégal',
+    secteur: 'Bâtiment / génie civil / VRD — budget public d\'investissement',
+    dateAnnonce: '2026-12-08',
+    resume: "L'Assemblée nationale a adopté le 8 décembre 2026 le budget du ministère des Infrastructures (728,4 Md FCFA en autorisations d'engagement, 716,1 Md FCFA en crédits de paiement), dont 98% dédiés à l'investissement ; premier budget de ce ministère créé en septembre 2025, le ministre Déthié Fall ayant annoncé une planification renforcée et des sanctions contre les entreprises défaillantes — signal de niveau d'investissement public BTP pour 2026, sans liste de projets détaillée à ce stade.",
+    lien: 'https://fr.allafrica.com/stories/202512090421.html'
+  },
+  {
+    id: 'sig_senegal_ferroviaire_dakar_tambacounda_aps_restitution_dec2026',
+    titre: "Sénégal : restitution des études d'avant-projet sommaire (APS) de la ligne ferroviaire Dakar-Tambacounda (467 km, ~1 500 Md FCFA)",
+    bailleurOuSource: 'Ministère des Transports terrestres et aériens / CFS (Société nationale des Chemins de fer) — presse (Dakaractu, Le Soleil, APA)',
+    pays: 'Sénégal',
+    secteur: 'Génie civil — infrastructure ferroviaire',
+    dateAnnonce: '2026-12-04',
+    resume: "Les études d'APS de la ligne Dakar-Tambacounda (réalisées par le bureau espagnol TYPSA pour la CFS) ont été restituées au ministre des Transports le 3-4 décembre 2026 lors d'un atelier à Dakar : ligne de 467 km, 26 gares/haltes dans 7 régions, coût indicatif ~1 500 Md FCFA, première phase d'un programme national visant 2 000 km de voies ferrées standard, avec des connexions étudiées vers les futurs ports de Ndayane et Bargny ; précise et actualise le signal du 20/11/2026 sur la relance de ce projet, qui restait vague sur le calendrier technique — aucun AO travaux identifié à ce stade.",
+    lien: 'https://www.dakaractu.com/CHEMIN-DE-FER-DAKAR-TAMBACOUNDA-LES-ETUDES-DU-PROJET-EN-PHASE-DE-RESTITUTION_a278844.html'
   }
 ];
