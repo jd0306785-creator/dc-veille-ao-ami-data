@@ -1006,5 +1006,15 @@ const SIGNAUX = [
     dateAnnonce: '2026-12-04',
     resume: "Les études d'APS de la ligne Dakar-Tambacounda (réalisées par le bureau espagnol TYPSA pour la CFS) ont été restituées au ministre des Transports le 3-4 décembre 2026 lors d'un atelier à Dakar : ligne de 467 km, 26 gares/haltes dans 7 régions, coût indicatif ~1 500 Md FCFA, première phase d'un programme national visant 2 000 km de voies ferrées standard, avec des connexions étudiées vers les futurs ports de Ndayane et Bargny ; précise et actualise le signal du 20/11/2026 sur la relance de ce projet, qui restait vague sur le calendrier technique — aucun AO travaux identifié à ce stade.",
     lien: 'https://www.dakaractu.com/CHEMIN-DE-FER-DAKAR-TAMBACOUNDA-LES-ETUDES-DU-PROJET-EN-PHASE-DE-RESTITUTION_a278844.html'
+  },
+  {
+    id: 'sig_togo_boad_plan_routier_500mds_2027_2029',
+    titre: "Togo : plan d'investissement routier de plus de 500 Md FCFA (2027-2029) et pistes de financement avec la BOAD à l'étude",
+    bailleurOuSource: "Ministère délégué chargé des Travaux publics (Togo) / Banque Ouest-Africaine de Développement (BOAD) — presse (AllAfrica, Republic of Togo)",
+    pays: 'Togo',
+    secteur: 'Génie civil / VRD — routes nationales',
+    dateAnnonce: '2026-12-01',
+    resume: "Le président de la BOAD, Serge Ekué, a rencontré fin novembre 2026 le ministre délégué aux Travaux publics, Sani Yaya, pour examiner les chantiers routiers que la banque pourrait appuyer ; le Togo prévoit d'investir plus de 500 Md FCFA dans ses routes nationales entre 2027 et 2029, dont 109 Md FCFA dès 2027. Aucun engagement de financement ferme ni liste de tronçons n'est confirmé à ce stade — simple intention/piste de financement en discussion, aucun AO identifié.",
+    lien: 'https://www.republicoftogo.com/toutes-les-rubriques/developpement/des-routes-a-financer-la-boad-a-l-ecoute'
   }
 ];
