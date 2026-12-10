@@ -2,7 +2,7 @@
 // bailleurs actifs, pas encore des AO/AMI formels. Synchronisé automatiquement (routine
 // quotidienne). Faits publics uniquement, résumés factuels.
 const SIGNAUX_META = {
-  derniereMiseAJour: '2026-12-09',
+  derniereMiseAJour: '2026-12-10',
   modeMiseAJour: 'automatique (routine quotidienne 7h)'
 };
 
@@ -646,16 +646,6 @@ const SIGNAUX = [
     dateAnnonce: '2026-10-06',
     resume: "Le ministre de l'Énergie et du Pétrole, El Hadji Abdourahmane Diouf, a annoncé le 1er octobre 2026 un programme d'environ 400 Md FCFA pour électrifier les 6 471 localités encore non desservies du Sénégal d'ici 2029. Lors d'une table ronde de financement tenue le 6 octobre 2026, les engagements des partenaires techniques et financiers (181 Md FCFA) et du secteur privé (817 Md FCFA) ont atteint environ 998 Md FCFA, dépassant le besoin initial — signal d'un pipeline important de travaux de construction/extension de réseaux électriques (lignes, postes, raccordements) à venir sur l'ensemble du territoire.",
     lien: 'https://lesoleil.sn/actualites/economie/acces-universel-a-lelectricite-998-milliards-de-fcfa-dengagements-pour-lobjectif-2029/'
-  },
-  {
-    id: 'sig_senegal_fhs_adhi_rwanda_1000_logements_verts',
-    titre: "Sénégal : le Fonds de l'Habitat Social (FHS) et le groupe rwandais ADHI International signent un partenariat de 39 Md FCFA pour 1 000 logements pilotes certifiés EDGE",
-    bailleurOuSource: 'Fonds de l\'Habitat Social (FHS, Sénégal) / ADHI International (Rwanda)',
-    pays: 'Sénégal',
-    secteur: 'Bâtiment — logement social/abordable, construction certifiée EDGE (basse consommation énergétique)',
-    dateAnnonce: '2026-06-09',
-    resume: "En marge des réunions annuelles de Shelter Afrique Development Bank à Rabat, le FHS et le groupe rwandais ADHI International ont signé le 9 juin 2026 un protocole d'accord pour un projet pilote de 1 000 logements intégrés, abordables et certifiés EDGE, pour un investissement estimé à 39 Md FCFA (~67 M$). Le FHS apporte le financement structuré, ADHI assure la conception et la construction du programme ; projet présenté comme un démonstrateur avant un passage à l'échelle de plusieurs milliers d'unités dans les années suivantes.",
-    lien: 'https://lesoleil.sn/actualites/economie/habitat-social-le-fhs-et-adhi-international-sallient-pour-un-projet-de-1-000-logements-verts/'
   },
   {
     id: 'sig_senegal_investisseurs_italiens_ports_bargny_ndayane_nikine',
