@@ -2,7 +2,7 @@
 // bailleurs actifs, pas encore des AO/AMI formels. Synchronisé automatiquement (routine
 // quotidienne). Faits publics uniquement, résumés factuels.
 const SIGNAUX_META = {
-  derniereMiseAJour: '2026-12-10',
+  derniereMiseAJour: '2026-12-13',
   modeMiseAJour: 'automatique (routine quotidienne 7h)'
 };
 
@@ -1016,5 +1016,35 @@ const SIGNAUX = [
     dateAnnonce: '2026-12-01',
     resume: "Le président de la BOAD, Serge Ekué, a rencontré fin novembre 2026 le ministre délégué aux Travaux publics, Sani Yaya, pour examiner les chantiers routiers que la banque pourrait appuyer ; le Togo prévoit d'investir plus de 500 Md FCFA dans ses routes nationales entre 2027 et 2029, dont 109 Md FCFA dès 2027. Aucun engagement de financement ferme ni liste de tronçons n'est confirmé à ce stade — simple intention/piste de financement en discussion, aucun AO identifié.",
     lien: 'https://www.republicoftogo.com/toutes-les-rubriques/developpement/des-routes-a-financer-la-boad-a-l-ecoute'
+  },
+  {
+    id: 'sig_togo_boad_port_lome_25mds_2026',
+    titre: "Togo : la BOAD annonce 25 milliards FCFA d'investissements liés au Port autonome de Lomé",
+    bailleurOuSource: 'Banque Ouest-Africaine de Développement (BOAD) — presse : AllAfrica',
+    pays: 'Togo',
+    secteur: "Infrastructures portuaires — signal de financement, pas encore d'AO identifié",
+    dateAnnonce: '2026-12-03',
+    resume: "La BOAD a annoncé le 3 décembre 2026 une enveloppe de 25 milliards FCFA liée à des investissements au Port autonome de Lomé ; la nature exacte des travaux, le calendrier et le maître d'ouvrage n'étaient pas précisés dans les sources consultées à ce stade — aucun AO identifié.",
+    lien: 'https://fr.allafrica.com/stories/202612030487.html'
+  },
+  {
+    id: 'sig_mr_bad_electrification_rurale_tranche1_2026',
+    titre: "Mauritanie : la BAD approuve la 1ère tranche d'un programme d'électrification rurale (~154 500 bénéficiaires, 55 localités)",
+    bailleurOuSource: 'Banque africaine de développement (BAD/AfDB) — presse : AllAfrica, Capmad',
+    pays: 'Mauritanie',
+    secteur: 'Infrastructures rurales / énergie — signal de financement amont, futurs marchés de travaux (lignes, postes, génie civil) à anticiper',
+    dateAnnonce: '2026-11-25',
+    resume: "Le Conseil d'administration de la BAD a approuvé le 25 novembre 2026 la première tranche d'un programme d'électrification rurale devant raccorder environ 154 500 personnes dans 55 localités en Mauritanie ; s'inscrit dans un portefeuille BAD-Mauritanie passé de 147 à 659 millions USD en trois ans selon Capmad — aucun AO travaux identifié à ce stade.",
+    lien: 'https://fr.allafrica.com/stories/202612010077.html'
+  },
+  {
+    id: 'sig_senegal_plf2027_budget_infrastructures_6013mds',
+    titre: "Sénégal : le projet de budget 2027 du Ministère des Infrastructures est estimé à ~601,3 milliards FCFA, dont 58% pour le programme routier/ferroviaire",
+    bailleurOuSource: 'Gouvernement du Sénégal — documents budgétaires (vie-publique.sn), relayés par la presse (Le Soleil, AllAfrica)',
+    pays: 'Sénégal',
+    secteur: "Bâtiment / génie civil / VRD — budget public d'investissement (routes, ferroviaire, bâtiments publics, ports/aéroports)",
+    dateAnnonce: '2026-11-21',
+    resume: "Les documents de préparation du projet de loi de finances 2027 (novembre 2026) chiffrent le budget du Ministère des Infrastructures à environ 601,3 milliards FCFA, en baisse d'environ 115 Md FCFA par rapport à l'enveloppe 2026 (716 Md FCFA en crédits de paiement) ; 58% de cette enveloppe (~349,2 Md FCFA) serait dédié au seul programme routier/ferroviaire. Complète le signal du 20/10/2026 sur les projets nommés du PLF 2027 (second pont de Ziguinchor, etc.) avec le cadrage budgétaire global — chiffres présentés comme indicatifs avant adoption définitive.",
+    lien: 'https://fr.allafrica.com/stories/202511210345.html'
   }
 ];
