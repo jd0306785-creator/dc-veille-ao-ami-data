@@ -2,7 +2,7 @@
 // bailleurs actifs, pas encore des AO/AMI formels. Synchronisé automatiquement (routine
 // quotidienne). Faits publics uniquement, résumés factuels.
 const SIGNAUX_META = {
-  derniereMiseAJour: '2026-12-13',
+  derniereMiseAJour: '2026-12-14',
   modeMiseAJour: 'automatique (routine quotidienne 7h)'
 };
 
@@ -1046,5 +1046,15 @@ const SIGNAUX = [
     dateAnnonce: '2026-11-21',
     resume: "Les documents de préparation du projet de loi de finances 2027 (novembre 2026) chiffrent le budget du Ministère des Infrastructures à environ 601,3 milliards FCFA, en baisse d'environ 115 Md FCFA par rapport à l'enveloppe 2026 (716 Md FCFA en crédits de paiement) ; 58% de cette enveloppe (~349,2 Md FCFA) serait dédié au seul programme routier/ferroviaire. Complète le signal du 20/10/2026 sur les projets nommés du PLF 2027 (second pont de Ziguinchor, etc.) avec le cadrage budgétaire global — chiffres présentés comme indicatifs avant adoption définitive.",
     lien: 'https://fr.allafrica.com/stories/202511210345.html'
+  },
+  {
+    id: 'sig_ci_4e_pont_abidjan_extension_cocody_dec2026',
+    titre: "Côte d'Ivoire : le ministre des Infrastructures sollicite ~130 Md FCFA auprès de la BAD pour prolonger le 4e pont d'Abidjan jusqu'à Cocody",
+    bailleurOuSource: "Déclaration du ministre des Infrastructures économiques, Yacouba Hien Sié — presse : Koaci",
+    pays: "Côte d'Ivoire",
+    secteur: 'Génie civil — ouvrage d\'art (extension de pont), mobilité urbaine à Abidjan',
+    dateAnnonce: '2026-12-10',
+    resume: "Lors d'une visite de terrain d'une délégation du Conseil d'administration de la BAD sur le Projet de transport urbain d'Abidjan le 10 décembre 2026, le ministre Hien Sié a sollicité environ 130 Md FCFA supplémentaires auprès de la BAD pour prolonger le 4e pont d'Abidjan (déjà financé par la BAD) jusqu'au quartier de Cocody, afin d'assurer une liaison est-ouest alternative vers la zone portuaire ; simple sollicitation à ce stade, aucun accord de financement ni AO identifié.",
+    lien: 'https://www.koaci.com/article/2026/12/10/cote-divoire/societe/cote-divoire-infrastructures-routieres-hien-sie-sollicite-130-milliards-fcfa-aupres-de-la-bad-pour-prolonger-le-4e-pont-jusqua-cocody_203538.html'
   }
 ];
