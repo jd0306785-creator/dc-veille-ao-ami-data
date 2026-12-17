@@ -2,7 +2,7 @@
 // bailleurs actifs, pas encore des AO/AMI formels. Synchronisé automatiquement (routine
 // quotidienne). Faits publics uniquement, résumés factuels.
 const SIGNAUX_META = {
-  derniereMiseAJour: '2026-12-14',
+  derniereMiseAJour: '2026-12-17',
   modeMiseAJour: 'automatique (routine quotidienne 7h)'
 };
 
@@ -1056,5 +1056,35 @@ const SIGNAUX = [
     dateAnnonce: '2026-12-10',
     resume: "Lors d'une visite de terrain d'une délégation du Conseil d'administration de la BAD sur le Projet de transport urbain d'Abidjan le 10 décembre 2026, le ministre Hien Sié a sollicité environ 130 Md FCFA supplémentaires auprès de la BAD pour prolonger le 4e pont d'Abidjan (déjà financé par la BAD) jusqu'au quartier de Cocody, afin d'assurer une liaison est-ouest alternative vers la zone portuaire ; simple sollicitation à ce stade, aucun accord de financement ni AO identifié.",
     lien: 'https://www.koaci.com/article/2026/12/10/cote-divoire/societe/cote-divoire-infrastructures-routieres-hien-sie-sollicite-130-milliards-fcfa-aupres-de-la-bad-pour-prolonger-le-4e-pont-jusqua-cocody_203538.html'
+  },
+  {
+    id: 'sig_benin_pacte_national_eau_2026_2030_abou_dhabi',
+    titre: "Bénin : 875 millions USD d'engagements mobilisés à Abou Dhabi pour le Pacte national pour l'eau 2026-2030 (BOAD, BAD, BADEA, AIIB, FAB)",
+    bailleurOuSource: 'BOAD, BAD, BADEA, AIIB, First Abu Dhabi Bank — presse : Afrik.com, La Nouvelle Tribune, Capmad',
+    pays: 'Bénin',
+    secteur: 'Génie civil / VRD — eau potable et assainissement (réseaux, usines de traitement)',
+    dateAnnonce: '2026-12-08',
+    resume: "En marge de la Conférence des Nations unies sur l'eau à Abou Dhabi le 8 décembre 2026, le Bénin a sécurisé environ 875 millions USD d'engagements (dont 105 milliards FCFA de lettre d'intention de la BOAD) pour la première phase (2027-2029) de son Pacte national pour l'eau 2026-2030, programme global estimé à 2,69-3,04 milliards USD ; les conventions de financement détaillées restent à négocier — stade de lettres d'intention, aucun AO travaux identifié à ce stade.",
+    lien: 'https://www.afrik.com/acces-a-l-eau-potable-le-benin-obtient-875-millions-de-dollars-d-engagements-financiers-a-abou-dhabi'
+  },
+  {
+    id: 'sig_ci_budget_2027_fonds_souverain_infrastructures',
+    titre: "Côte d'Ivoire : le budget de l'État 2027 (18 466 Md FCFA), voté par le Sénat, lance un fonds souverain dédié aux infrastructures stratégiques",
+    bailleurOuSource: "Gouvernement de Côte d'Ivoire (ministre du Budget Adama Coulibaly) — presse : AIP, Koaci",
+    pays: "Côte d'Ivoire",
+    secteur: 'Infrastructures stratégiques et prioritaires — transversal BTP / génie civil',
+    dateAnnonce: '2026-12-07',
+    resume: "Le ministre du Budget Adama Coulibaly a défendu devant le Sénat, le 7 décembre 2026, le budget de l'État 2027 arrêté à 18 466,1 Md FCFA (+6,4%), incluant une dotation initiale de 100 Md FCFA pour le lancement d'un fonds souverain destiné à financer des infrastructures stratégiques et prioritaires ; budget-cadre voté, projets d'exécution concrets encore à préciser — aucun AO identifié à ce stade.",
+    lien: 'https://www.aip.ci/cote-divoire-aip-le-budget-de-letat-2027-arrete-a-18-466-milliards-fcfa/'
+  },
+  {
+    id: 'sig_ci_budget_2027_urbanisme_logement_198mds',
+    titre: "Côte d'Ivoire : le budget 2027 du ministère de l'Urbanisme, du Logement et du Foncier s'élève à 198 milliards FCFA",
+    bailleurOuSource: "Gouvernement de Côte d'Ivoire (ministre Moussa Sanogo) — presse : Koaci",
+    pays: "Côte d'Ivoire",
+    secteur: 'Bâtiment — logement, urbanisme, aménagement foncier',
+    dateAnnonce: '2026-12-11',
+    resume: "Le ministre de l'Urbanisme, du Logement et du Foncier, Moussa Sanogo, a défendu devant le Sénat le 11 décembre 2026 un budget 2027 de 198,023 Md FCFA réparti sur quatre programmes de la politique du logement, après adoption à l'unanimité par les députés le 16 novembre 2026 ; cadrage budgétaire voté pour une année électorale, programmes d'exécution (construction de logements) encore à détailler — aucun AO identifié à ce stade.",
+    lien: 'https://www.koaci.com/index.php/article/2026/12/11/cote-divoire/economie/cote-divoire-budget-2027-moussa-sanogo-convainc-les-senateurs-avec-un-programme-axe-sur-le-foncier-et-le-logement_203567.html'
   }
 ];
