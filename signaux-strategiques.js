@@ -2,7 +2,7 @@
 // bailleurs actifs, pas encore des AO/AMI formels. Synchronisé automatiquement (routine
 // quotidienne). Faits publics uniquement, résumés factuels.
 const SIGNAUX_META = {
-  derniereMiseAJour: '2026-12-17',
+  derniereMiseAJour: '2026-12-18',
   modeMiseAJour: 'automatique (routine quotidienne 7h)'
 };
 
@@ -1086,5 +1086,15 @@ const SIGNAUX = [
     dateAnnonce: '2026-12-11',
     resume: "Le ministre de l'Urbanisme, du Logement et du Foncier, Moussa Sanogo, a défendu devant le Sénat le 11 décembre 2026 un budget 2027 de 198,023 Md FCFA réparti sur quatre programmes de la politique du logement, après adoption à l'unanimité par les députés le 16 novembre 2026 ; cadrage budgétaire voté pour une année électorale, programmes d'exécution (construction de logements) encore à détailler — aucun AO identifié à ce stade.",
     lien: 'https://www.koaci.com/index.php/article/2026/12/11/cote-divoire/economie/cote-divoire-budget-2027-moussa-sanogo-convainc-les-senateurs-avec-un-programme-axe-sur-le-foncier-et-le-logement_203567.html'
+  },
+  {
+    id: 'sig_sn_fobis_2026_forum_btp_financement',
+    titre: "Sénégal : 2e édition du FOBIS (Forum du BTP et des Infrastructures du Sénégal), 18-19 décembre 2026 à Dakar, discussion sur un modèle de financement avec le ministre des Infrastructures",
+    bailleurOuSource: 'SPEBTPS / CNP (Assises de l\'Entreprise 2026) — presse : Dakaractu',
+    pays: 'Sénégal',
+    secteur: 'BTP / infrastructures — financement du secteur et relance des chantiers',
+    dateAnnonce: '2026-12-15',
+    resume: "Le FOBIS 2026, forum-salon consacré au BTP et aux infrastructures piloté par le président du SPEBTPS Oumar Ndir, se tient les 18 et 19 décembre 2026 au King Fahd Palace à Dakar dans le cadre des Assises de l'Entreprise du CNP, avec une quarantaine d'exposants et des échanges présidés par le ministre des Infrastructures sur un modèle de financement pour résorber le déficit d'infrastructures ; aucun AO identifié à ce stade, signal amont sur la relance du secteur et un possible 'New Deal' de financement BTP-État.",
+    lien: 'https://www.dakaractu.com/Integration-africaine-New-Deal-du-BTP-cyber-risques-Le-CNP-ancre-ses-Assises-2026-dans-l-agenda-du-secteur-prive_a279227.amp.html'
   }
 ];
