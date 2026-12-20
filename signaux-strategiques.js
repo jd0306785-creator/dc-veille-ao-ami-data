@@ -2,7 +2,7 @@
 // bailleurs actifs, pas encore des AO/AMI formels. Synchronisé automatiquement (routine
 // quotidienne). Faits publics uniquement, résumés factuels.
 const SIGNAUX_META = {
-  derniereMiseAJour: '2026-12-18',
+  derniereMiseAJour: '2026-12-20',
   modeMiseAJour: 'automatique (routine quotidienne 7h)'
 };
 
@@ -216,16 +216,6 @@ const SIGNAUX = [
     dateAnnonce: '2026-08-05',
     resume: "À l'occasion de l'ouverture de la première ambassade résidente du Canada à Cotonou, la ministre canadienne des Affaires étrangères a confirmé un financement de 18,3 M$ (fonds CACF géré par la BAD) pour le Port Autonome de Cotonou : création du Terminal 5 (25 ha gagnés sur la mer) et d'un parking tampon « Zongo » de 14 ha pour le trafic de camions, dans le cadre d'un programme plus large de modernisation portuaire soutenu par la BAD.",
     lien: 'https://lanouvelletribune.info/2026/08/benin-le-canada-investit-183-millions-de-dollars-dans-la-modernisation-du-port-de-cotonou/'
-  },
-  {
-    id: 'sig_bid_ci_corridor_tafire_ferkessedougou',
-    titre: "Côte d'Ivoire : la BID mobilise 235 M$ (~130 milliards FCFA) pour le tronçon autoroutier Tafiré-Ferkessédougou du corridor Abidjan-Burkina Faso-Mali",
-    bailleurOuSource: 'Banque Islamique de Développement (BID/IsDB)',
-    pays: "Côte d'Ivoire",
-    secteur: 'Génie civil / infrastructures routières (autoroute)',
-    dateAnnonce: '2026-06-19',
-    resume: "La Côte d'Ivoire et la BID ont signé le 19 juin 2026 à Bakou un accord de financement complémentaire de 235 millions de dollars pour la construction du tronçon Tafiré-Ferkessédougou (environ 60 km, réparti en deux lots) du corridor autoroutier reliant Abidjan aux frontières du Burkina Faso et du Mali, portant la contribution cumulée de la BID à ce corridor à près d'un milliard de dollars.",
-    lien: 'https://www.agenceecofin.com/actualites/2306-139525-cote-d-ivoire-235-millions-de-la-bid-pour-un-troncon-du-corridor-abidjan-burkina-faso-mali'
   },
   {
     id: 'sig_afd_ci_marches_bouake_yopougon',
@@ -1096,5 +1086,25 @@ const SIGNAUX = [
     dateAnnonce: '2026-12-15',
     resume: "Le FOBIS 2026, forum-salon consacré au BTP et aux infrastructures piloté par le président du SPEBTPS Oumar Ndir, se tient les 18 et 19 décembre 2026 au King Fahd Palace à Dakar dans le cadre des Assises de l'Entreprise du CNP, avec une quarantaine d'exposants et des échanges présidés par le ministre des Infrastructures sur un modèle de financement pour résorber le déficit d'infrastructures ; aucun AO identifié à ce stade, signal amont sur la relance du secteur et un possible 'New Deal' de financement BTP-État.",
     lien: 'https://www.dakaractu.com/Integration-africaine-New-Deal-du-BTP-cyber-risques-Le-CNP-ancre-ses-Assises-2026-dans-l-agenda-du-secteur-prive_a279227.amp.html'
+  },
+  {
+    id: 'sig_senegal_bm_490m_revue_fmi_dec2026',
+    titre: "Sénégal : la Banque mondiale prépare environ 490 M$ de nouveaux financements, examen prévu le 22 décembre 2026",
+    bailleurOuSource: 'Banque mondiale — presse : Agence Ecofin (relayé par Senego), Reuters',
+    pays: 'Sénégal',
+    secteur: 'Appui budgétaire et protection sociale — transversal, aucun lien direct travaux à ce stade',
+    dateAnnonce: '2026-12-19',
+    resume: "Selon Agence Ecofin et Reuters, la Banque mondiale doit examiner le 22 décembre 2026 deux nouvelles opérations pour le Sénégal : une opération d'environ 400 M$ (crédit IDA de 300 M$ et prêt court terme de 100 M$) et une opération de protection sociale d'environ 90 M$ (crédit IDA de 75 M$ et don de 15 M$ du programme sahélien de protection sociale adaptative) ; l'examen coïncide avec celui du programme FMI de 2,2 Md$, et fait suite au règlement début décembre d'arriérés d'environ 60 M$ envers la Banque mondiale — financements non encore approuvés, aucun lien direct avec des travaux BTP identifié à ce stade, à suivre pour un éventuel effet d'entraînement sur les décaissements de projets d'infrastructures existants.",
+    lien: 'https://senego.com/banque-mondiale-490-millions-de-dollars-prepares-pour-le-senegal-examen-prevu-le-22-decembre_2035932.html'
+  },
+  {
+    id: 'sig_berd_bureau_abidjan_mou_boad_2026',
+    titre: "Côte d'Ivoire : la BERD ouvre un bureau résident à Abidjan et annonce 250 M€ de nouveaux engagements ; protocole d'accord avec la BOAD pour un mécanisme de financement réciproque de 400 M€",
+    bailleurOuSource: 'BERD (Banque européenne pour la reconstruction et le développement) et BOAD — presse : Abidjan.net, Sika Finance',
+    pays: "Côte d'Ivoire / zone UEMOA",
+    secteur: "Financement multisectoriel — nouveau bailleur actif dans la zone, effet d'entraînement possible sur le financement d'infrastructures BTP",
+    dateAnnonce: '2026-11-24',
+    resume: "La BERD a ouvert le 23 novembre 2026 son bureau résident à Abidjan ; sa présidente Odile Renaud-Basso, en visite jusqu'au 25 novembre, y a annoncé 250 M€ de nouveaux engagements. Le 24 novembre 2026, la BOAD et la BERD ont signé un protocole d'accord prévoyant l'étude d'un mécanisme innovant de financement réciproque en euros et en francs CFA pouvant atteindre 400 M€, visant à réduire le risque de change des entreprises ouest-africaines et à donner à la BOAD des ressources longues en euros — signal de montée en puissance d'un bailleur jusqu'ici peu actif dans la zone, aucun AO identifié à ce stade.",
+    lien: 'https://news.abidjan.net/articles/750144/cooperation-la-berd-ouvre-son-bureau-resident-a-abidjan'
   }
 ];

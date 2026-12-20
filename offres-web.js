@@ -2,7 +2,7 @@
 // Fichier volontairement allégé : uniquement des faits publics (titre, client, pays,
 // type, tier, lien, échéance). Aucune analyse stratégique interne DC n'est publiée ici.
 const OFFRES_WEB_META = {
-  derniereMiseAJour: '2026-12-18',
+  derniereMiseAJour: '2026-12-20',
   modeMiseAJour: 'automatique (routine quotidienne 7h)'
 };
 
@@ -34,5 +34,19 @@ const OFFRES_WEB = [
     source: 'Banque islamique de développement (BIsD) — avis de passation de marché, projet MRT 1056',
     lien: 'https://www.isdb.org/project-procurement/fr/node/4329',
     deadline: '2026-12-22'
+  },
+  {
+    id: 'ao_sn_ageroute_pcza_amenagements_connexes_phase2_2026',
+    titre: "Sénégal : Construction d'aménagements connexes (salles de classe, poste de santé, marché, PTFM etc.) — Phase 2, projet PCZA",
+    client: "AGEROUTE Sénégal pour le compte du Projet d'Amélioration de la Connectivité dans les Zones de production Agricole (PCZA)",
+    type: 'AO',
+    secteur: 'Bâtiment — petits ouvrages collectifs (salles de classe, poste de santé, marché, plateforme multifonctionnelle)',
+    pays: 'Sénégal',
+    tier: 'B',
+    quickWin: false,
+    quickWinNote: "Corps de métier bâtiment cœur de DC, mais durée d'exécution, nombre de sites et modalités de paiement non confirmés dans les sources publiques consultées",
+    source: "AGEROUTE Sénégal — réf. SN-AGEROUTE-567712-CW-RFB, projet PCZA financé par la Banque mondiale (IDA)",
+    lien: 'https://allbusiness.africa/tenders/construction-damenagements-connexes-salles-de-classe-poste-de-sante-marche-ptfm-etc-phase-2',
+    deadline: '2027-01-07'
   }
 ];
