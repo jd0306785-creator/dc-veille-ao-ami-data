@@ -2,7 +2,7 @@
 // Fichier volontairement allégé : uniquement des faits publics (titre, client, pays,
 // type, tier, lien, échéance). Aucune analyse stratégique interne DC n'est publiée ici.
 const OFFRES_WEB_META = {
-  derniereMiseAJour: '2026-12-20',
+  derniereMiseAJour: '2026-12-21',
   modeMiseAJour: 'automatique (routine quotidienne 7h)'
 };
 
@@ -36,17 +36,31 @@ const OFFRES_WEB = [
     deadline: '2026-12-22'
   },
   {
-    id: 'ao_sn_ageroute_pcza_amenagements_connexes_phase2_2026',
-    titre: "Sénégal : Construction d'aménagements connexes (salles de classe, poste de santé, marché, PTFM etc.) — Phase 2, projet PCZA",
-    client: "AGEROUTE Sénégal pour le compte du Projet d'Amélioration de la Connectivité dans les Zones de production Agricole (PCZA)",
+    id: 'ao_benin_maep_entrepots_agricoles_pdicva_2026',
+    titre: "Bénin : Construction de trois entrepôts de stockage agricole (300 t chacun, 900 t au total) à Alétan, Wéna et Tondikoaria — projet PDI-CVA",
+    client: "Ministère de l'Agriculture, de l'Élevage et de la Pêche (MAEP) — projet de développement intégré des chaînes de valeurs agricoles (PDI-CVA), réf. T_PDI-CVA_122215",
     type: 'AO',
-    secteur: 'Bâtiment — petits ouvrages collectifs (salles de classe, poste de santé, marché, plateforme multifonctionnelle)',
-    pays: 'Sénégal',
-    tier: 'B',
+    secteur: 'Bâtiment — construction neuve de magasins/entrepôts de stockage agricole (3 lots distincts)',
+    pays: 'Bénin',
+    tier: 'C',
+    quickWin: true,
+    quickWinNote: "Petits bâtiments simples (entrepôts de 300 t), 3 lots distincts (pas de groupement lourd), corps de métier bâtiment cœur de DC — mais ce lot serait financé sur le budget national (d'où tier C) alors que le PDI-CVA est globalement financé par la BID ; durée d'exécution, avance et décomptes non confirmés dans les sources consultées, à vérifier dans le DAO",
+    source: "Ministère de l'Agriculture, de l'Élevage et de la Pêche (Bénin) — addendum du 16/12/2026 relayé par Beninwebtv",
+    lien: 'https://beninwebtv.bj/benin-entrepots-agricoles-appel-offres-29-decembre-2026/',
+    deadline: '2026-12-29'
+  },
+  {
+    id: 'ao_niger_bceao_reamenagement_10eetage_niamey_2026',
+    titre: "[Zone à risque sécuritaire] Niger : Travaux de réaménagement des locaux du 10e étage de l'Agence principale de la BCEAO à Niamey",
+    client: 'BCEAO — Agence principale de Niamey',
+    type: 'AO',
+    secteur: 'Bâtiment — réaménagement/aménagement intérieur de bureaux (environ 600 m², 12 lots)',
+    pays: 'Niger',
+    tier: 'A',
     quickWin: false,
-    quickWinNote: "Corps de métier bâtiment cœur de DC, mais durée d'exécution, nombre de sites et modalités de paiement non confirmés dans les sources publiques consultées",
-    source: "AGEROUTE Sénégal — réf. SN-AGEROUTE-567712-CW-RFB, projet PCZA financé par la Banque mondiale (IDA)",
-    lien: 'https://allbusiness.africa/tenders/construction-damenagements-connexes-salles-de-classe-poste-de-sante-marche-ptfm-etc-phase-2',
-    deadline: '2027-01-07'
+    quickWinNote: "Financement Tier A (ressources propres BCEAO) sécurisant et surface réduite (~600 m²), mais marché subdivisé en 12 lots (pas un lot unique/petit nombre) et Niger classé zone à risque sécuritaire par DC — à examiner avec prudence",
+    source: "BCEAO — avis d'appel d'offres, visite des lieux tenue le 15/12/2026",
+    lien: 'https://www.bceao.int/index.php/fr/appels-offres/travaux-de-reamenagement-des-locaux-du-10-etage-de-lagence-principale-de-la-bceao',
+    deadline: '2026-12-24'
   }
 ];
