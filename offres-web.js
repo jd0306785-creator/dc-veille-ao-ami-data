@@ -2,7 +2,7 @@
 // Fichier volontairement allégé : uniquement des faits publics (titre, client, pays,
 // type, tier, lien, échéance). Aucune analyse stratégique interne DC n'est publiée ici.
 const OFFRES_WEB_META = {
-  derniereMiseAJour: '2026-12-21',
+  derniereMiseAJour: '2026-12-22',
   modeMiseAJour: 'automatique (routine quotidienne 7h)'
 };
 
@@ -62,5 +62,19 @@ const OFFRES_WEB = [
     source: "BCEAO — avis d'appel d'offres, visite des lieux tenue le 15/12/2026",
     lien: 'https://www.bceao.int/index.php/fr/appels-offres/travaux-de-reamenagement-des-locaux-du-10-etage-de-lagence-principale-de-la-bceao',
     deadline: '2026-12-24'
+  },
+  {
+    id: 'ao_mali_bceao_renovation_logements_sikasso_2026',
+    titre: "[Zone à risque sécuritaire] Mali : Travaux de rénovation des logements de l'Agence auxiliaire de Sikasso (BCEAO)",
+    client: 'BCEAO — Agence auxiliaire de Sikasso',
+    type: 'AO',
+    secteur: "Bâtiment — rénovation de logements de fonction/de passage",
+    pays: 'Mali',
+    tier: 'A',
+    quickWin: false,
+    quickWinNote: "Financement Tier A (ressources propres BCEAO) sécurisant et petit ouvrage de rénovation (probablement courte durée), mais Mali classé zone à risque sécuritaire par DC et modalités de paiement (avance, décomptes) non confirmées dans les sources consultées — à examiner avec prudence",
+    source: "BCEAO — avis d'appel d'offres",
+    lien: 'https://www.bceao.int/fr/appels-offres/travaux-de-renovation-des-logements-de-lagence-auxiliaire-de-sikasso',
+    deadline: '2026-12-23'
   }
 ];

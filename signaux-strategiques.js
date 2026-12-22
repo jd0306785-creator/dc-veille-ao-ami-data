@@ -2,11 +2,21 @@
 // bailleurs actifs, pas encore des AO/AMI formels. Synchronisé automatiquement (routine
 // quotidienne). Faits publics uniquement, résumés factuels.
 const SIGNAUX_META = {
-  derniereMiseAJour: '2026-12-20',
+  derniereMiseAJour: '2026-12-22',
   modeMiseAJour: 'automatique (routine quotidienne 7h)'
 };
 
 const SIGNAUX = [
+  {
+    id: 'sig_ci_boad_centre_maintenance_aeronautique_aci_dec2026',
+    titre: "Côte d'Ivoire : la BOAD finance 35 milliards FCFA (~62 M$) pour un centre de maintenance aéronautique d'Air Côte d'Ivoire à Abidjan",
+    bailleurOuSource: 'BOAD — presse : FinancialAfrik, APA News, Afrique-sur7',
+    pays: "Côte d'Ivoire",
+    secteur: "Génie civil / bâtiment industriel — construction d'un centre régional de maintenance, réparation et révision (MRO) aéronautique",
+    dateAnnonce: '2026-12-17',
+    resume: "Le Conseil des ministres ivoirien a ratifié par décret, le 16 décembre 2026, un prêt de 35 milliards FCFA (~62 M$) de la BOAD destiné à financer la construction à Abidjan d'un centre régional de maintenance, réparation et révision (MRO) aéronautique pour Air Côte d'Ivoire, dimensionné pour servir aussi d'autres compagnies d'Afrique de l'Ouest et du Centre ; signal amont de futurs travaux de génie civil/bâtiment industriel à Abidjan, aucun AO de travaux identifié à ce stade.",
+    lien: 'https://www.financialafrik.com/2026/12/17/air-cote-divoire-35-milliards-de-fcfa-pour-batir-un-centre-de-maintenance-aeronautique-a-abidjan/'
+  },
   {
     id: 'sig_ci_afd_mambo_vigiclimm2_dec2026',
     titre: "Côte d'Ivoire : l'AFD mobilise ~60 Md FCFA (90 M€) pour les programmes MAMBO (mobilité urbaine) et VIGICLIMM 2 (résilience climatique)",
