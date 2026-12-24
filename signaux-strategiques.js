@@ -2,11 +2,31 @@
 // bailleurs actifs, pas encore des AO/AMI formels. Synchronisé automatiquement (routine
 // quotidienne). Faits publics uniquement, résumés factuels.
 const SIGNAUX_META = {
-  derniereMiseAJour: '2026-12-22',
+  derniereMiseAJour: '2026-12-24',
   modeMiseAJour: 'automatique (routine quotidienne 7h)'
 };
 
 const SIGNAUX = [
+  {
+    id: 'sig_senegal_bad_route_senoba_ziguinchor_mpack_dec2026',
+    titre: "Sénégal : la BAD approuve 98,2 M$ pour la réhabilitation de 172 km de la route Sénoba–Ziguinchor–M'Pack",
+    bailleurOuSource: 'Banque africaine de développement (BAD), cofinancement BEI/UE/État du Sénégal — presse : Agence Ecofin',
+    pays: 'Sénégal',
+    secteur: 'Génie civil / VRD — réhabilitation routière',
+    dateAnnonce: '2026-12-16',
+    resume: "Le Conseil d'administration de la BAD a approuvé le 16 décembre 2026 un financement de 98,2 M$ pour la réhabilitation des 172 km de l'axe Sénoba–Ziguinchor–M'Pack, dans le cadre d'un programme cofinancé avec la Banque européenne d'investissement, l'Union européenne et l'État du Sénégal, pour un coût total estimé à 197,5 M$ — signal amont de futurs marchés de travaux routiers en Casamance, aucun AO de travaux identifié à ce stade.",
+    lien: 'https://www.agenceecofin.com/infrastructures/2806-58158-la-bad-alloue-98-2-millions-au-senegal-pour-lamelioration-des-infrastructures-routieres'
+  },
+  {
+    id: 'sig_senegal_deblocage_financements_fmi_bm_bad_dec2026',
+    titre: "Sénégal : déblocage quasi simultané de financements du FMI (~2 Md$), de la Banque mondiale (400 M$) et de la BAD (300 M€) fin décembre 2026",
+    bailleurOuSource: 'FMI, Banque mondiale, BAD — presse : PressAfrik, Xalima, Seneweb',
+    pays: 'Sénégal',
+    secteur: 'Macro-financier — appuis budgétaires, conditionne la mobilisation de financements infrastructures en attente',
+    dateAnnonce: '2026-12-22',
+    resume: "Après l'accord de principe du 1er septembre 2026 (cf. signal FMI FEC déjà suivi), le Conseil d'administration du FMI a approuvé le 21 décembre 2026 un programme de Facilité Élargie de Crédit d'environ 2 Md$ sur 36 mois pour le Sénégal ; dès le lendemain, la Banque mondiale a validé une première tranche de 400 M$ d'appui budgétaire (sur une enveloppe totale envisagée de 1,1 Md$ sur trois ans) et la BAD a approuvé un prêt de 300 M€ (~196,7 Md FCFA) pour l'énergie et l'agriculture — déblocage qui pourrait faciliter la reprise de décaissements sur des projets d'infrastructures existants, aucun AO de travaux identifié directement à ce stade.",
+    lien: 'https://www.pressafrik.com/Senegal-la-BAD-accorde-un-pret-de-300-millions-d-euros-pour-soutenir-l-energie-et-l-agriculture_a316572.html'
+  },
   {
     id: 'sig_ci_boad_centre_maintenance_aeronautique_aci_dec2026',
     titre: "Côte d'Ivoire : la BOAD finance 35 milliards FCFA (~62 M$) pour un centre de maintenance aéronautique d'Air Côte d'Ivoire à Abidjan",
@@ -376,16 +396,6 @@ const SIGNAUX = [
     dateAnnonce: '2026-07-15',
     resume: "L'Agence de développement urbain et municipal du Togo (CITAFRIC) a lancé un appel à manifestation d'intérêt pour recruter une firme chargée d'élaborer le cahier des charges architecturales et techniques du programme de construction de 20 000 logements à coûts abordables (financé par un prêt de la BAD, complété par la BOAD), déployé principalement sur le site de Kpomé-Dalavé (1 177 ha) ainsi qu'à Sagbado-Avoèmé et Yokoè-Kopegan — signal amont avant de futurs marchés de construction de logements à grande échelle au Togo.",
     lien: 'https://www.togofirst.com/fr/btp/1507-19569-construction-de-20-000-logements-le-togo-amorce-une-nouvelle-etape'
-  },
-  {
-    id: 'sig_boad_nouveau_siege_lome_ami_architecture',
-    titre: "Togo : la BOAD lance une AMI pour la conception (maîtrise d'œuvre) de son nouvel immeuble de siège à Lomé",
-    bailleurOuSource: 'BOAD (ressources propres)',
-    pays: 'Togo',
-    secteur: "Bâtiment tertiaire — conception/maîtrise d'œuvre d'un nouvel immeuble de bureaux",
-    dateAnnonce: '2026-06-23',
-    resume: "La BOAD a publié l'AMI n°001/2026/DAG/DPA/BOAD pour recruter un cabinet d'architecture chargé de la maîtrise d'œuvre complète de la construction d'un nouvel immeuble à son siège de Lomé, destiné à pallier les limites de capacité et d'infrastructures techniques du bâtiment actuel — signal amont avant un futur marché de construction du nouveau siège BOAD.",
-    lien: 'https://www.boad.org/fr/opportunites/appels-doffre/ami-001-2026-architecture-nouveau-siege-boad-lome/'
   },
   {
     id: 'sig_senegal_fmi_accord_fec_2026',
