@@ -2,7 +2,7 @@
 // bailleurs actifs, pas encore des AO/AMI formels. Synchronisé automatiquement (routine
 // quotidienne). Faits publics uniquement, résumés factuels.
 const SIGNAUX_META = {
-  derniereMiseAJour: '2026-12-24',
+  derniereMiseAJour: '2026-12-25',
   modeMiseAJour: 'automatique (routine quotidienne 7h)'
 };
 
@@ -1126,5 +1126,15 @@ const SIGNAUX = [
     dateAnnonce: '2026-11-24',
     resume: "La BERD a ouvert le 23 novembre 2026 son bureau résident à Abidjan ; sa présidente Odile Renaud-Basso, en visite jusqu'au 25 novembre, y a annoncé 250 M€ de nouveaux engagements. Le 24 novembre 2026, la BOAD et la BERD ont signé un protocole d'accord prévoyant l'étude d'un mécanisme innovant de financement réciproque en euros et en francs CFA pouvant atteindre 400 M€, visant à réduire le risque de change des entreprises ouest-africaines et à donner à la BOAD des ressources longues en euros — signal de montée en puissance d'un bailleur jusqu'ici peu actif dans la zone, aucun AO identifié à ce stade.",
     lien: 'https://news.abidjan.net/articles/750144/cooperation-la-berd-ouvre-son-bureau-resident-a-abidjan'
+  },
+  {
+    id: 'sig_mauritanie_port_nouadhibou_besix_jandenul_dec2026',
+    titre: "Mauritanie : contrat de 260,9 M€ signé avec le consortium belge BESIX/Jan De Nul pour la construction du port en eau profonde de Nouadhibou",
+    bailleurOuSource: 'Gouvernement de Mauritanie (montage EPC+F) — presse : BeninWebTV, DredgeWire, Baird Maritime',
+    pays: 'Mauritanie',
+    secteur: "Génie civil / VRD — infrastructures portuaires (quai, dragage, terre-plein) et travaux routiers/réseaux connexes (voie de contournement, eau, électricité, télécoms)",
+    dateAnnonce: '2026-12-17',
+    resume: "Le 17 décembre 2026, le gouvernement mauritanien a signé avec le consortium belge BESIX/Jan De Nul un contrat de 260,9 M€ (montage EPC+F) pour la construction du port en eau profonde de Nouadhibou, incluant un quai de 650 m (profondeur jusqu'à 16 m), un terre-plein de 21 ha gagné sur la mer, une voie de contournement de Nouadhibou ainsi que des réseaux d'eau, d'électricité et de télécoms connexes ; contrat principal attribué à un consortium étranger, mais signal de travaux routiers/VRD connexes à suivre localement dans la région de Dakhlet Nouadhibou, distinct du programme de développement régional déjà suivi.",
+    lien: 'https://beninwebtv.bj/mauritanie-un-contrat-de-2609-millions-deuros-pour-le-port-en-eau-profonde-de-nouadhibou/'
   }
 ];

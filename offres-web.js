@@ -2,7 +2,7 @@
 // Fichier volontairement allégé : uniquement des faits publics (titre, client, pays,
 // type, tier, lien, échéance). Aucune analyse stratégique interne DC n'est publiée ici.
 const OFFRES_WEB_META = {
-  derniereMiseAJour: '2026-12-24',
+  derniereMiseAJour: '2026-12-25',
   modeMiseAJour: 'automatique (routine quotidienne 7h)'
 };
 
@@ -48,19 +48,5 @@ const OFFRES_WEB = [
     source: "Ministère de l'Agriculture, de l'Élevage et de la Pêche (Bénin) — addendum du 16/12/2026 relayé par Beninwebtv",
     lien: 'https://beninwebtv.bj/benin-entrepots-agricoles-appel-offres-29-decembre-2026/',
     deadline: '2026-12-29'
-  },
-  {
-    id: 'ao_niger_bceao_reamenagement_10eetage_niamey_2026',
-    titre: "[Zone à risque sécuritaire] Niger : Travaux de réaménagement des locaux du 10e étage de l'Agence principale de la BCEAO à Niamey",
-    client: 'BCEAO — Agence principale de Niamey',
-    type: 'AO',
-    secteur: 'Bâtiment — réaménagement/aménagement intérieur de bureaux (environ 600 m², 12 lots)',
-    pays: 'Niger',
-    tier: 'A',
-    quickWin: false,
-    quickWinNote: "Financement Tier A (ressources propres BCEAO) sécurisant et surface réduite (~600 m²), mais marché subdivisé en 12 lots (pas un lot unique/petit nombre) et Niger classé zone à risque sécuritaire par DC — à examiner avec prudence",
-    source: "BCEAO — avis d'appel d'offres, visite des lieux tenue le 15/12/2026",
-    lien: 'https://www.bceao.int/index.php/fr/appels-offres/travaux-de-reamenagement-des-locaux-du-10-etage-de-lagence-principale-de-la-bceao',
-    deadline: '2026-12-24'
   }
 ];
