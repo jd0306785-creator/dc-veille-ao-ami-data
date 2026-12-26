@@ -2,7 +2,7 @@
 // bailleurs actifs, pas encore des AO/AMI formels. Synchronisé automatiquement (routine
 // quotidienne). Faits publics uniquement, résumés factuels.
 const SIGNAUX_META = {
-  derniereMiseAJour: '2026-12-25',
+  derniereMiseAJour: '2026-12-26',
   modeMiseAJour: 'automatique (routine quotidienne 7h)'
 };
 
@@ -1136,5 +1136,25 @@ const SIGNAUX = [
     dateAnnonce: '2026-12-17',
     resume: "Le 17 décembre 2026, le gouvernement mauritanien a signé avec le consortium belge BESIX/Jan De Nul un contrat de 260,9 M€ (montage EPC+F) pour la construction du port en eau profonde de Nouadhibou, incluant un quai de 650 m (profondeur jusqu'à 16 m), un terre-plein de 21 ha gagné sur la mer, une voie de contournement de Nouadhibou ainsi que des réseaux d'eau, d'électricité et de télécoms connexes ; contrat principal attribué à un consortium étranger, mais signal de travaux routiers/VRD connexes à suivre localement dans la région de Dakhlet Nouadhibou, distinct du programme de développement régional déjà suivi.",
     lien: 'https://beninwebtv.bj/mauritanie-un-contrat-de-2609-millions-deuros-pour-le-port-en-eau-profonde-de-nouadhibou/'
+  },
+  {
+    id: 'sig_ci_boad_100mds_metro_secteur_prive_dec2026',
+    titre: "Côte d'Ivoire : la BOAD approuve un nouveau paquet de 100 Md FCFA, dont 25 Md FCFA pour prolonger son soutien au métro d'Abidjan",
+    bailleurOuSource: 'BOAD — presse : Sika Finance, Capmad, Le360 Afrique',
+    pays: "Côte d'Ivoire",
+    secteur: "Génie civil — financement de la ligne 1 du métro d'Abidjan (facilité de trésorerie) et infrastructures énergétiques",
+    dateAnnonce: '2026-12-16',
+    resume: "Lors de la session de son conseil d'administration tenue le 16 décembre 2026 sous la présidence de Serge Ekué, la BOAD a approuvé un nouveau paquet de financements de 100 Md FCFA, portant le total validé sur l'année à 1441,74 Md FCFA ; il comprend notamment 25 Md FCFA pour un deuxième renouvellement de facilité de trésorerie sécurisant la construction et l'exploitation de la ligne 1 du métro d'Abidjan (mise en service commerciale visée début 2029) et 35 Md FCFA pour le secteur privé — signal de poursuite du financement du plus grand chantier de transport de la sous-région, aucun nouvel AO de travaux identifié à ce stade.",
+    lien: 'https://www.sikafinance.com/marches/uemoa-la-boad-approuve-100-milliards-fcfa-de-nouveaux-financements_66415'
+  },
+  {
+    id: 'sig_ci_bidc_pomaci_agro_industrielle_sinematiali_dec2026',
+    titre: "Côte d'Ivoire : la BIDC approuve 9,731 Md FCFA pour une unité agro-industrielle de transformation de noix de cajou à Sinématiali (POMACI)",
+    bailleurOuSource: "Banque d'investissement et de développement de la CEDEAO (BIDC) — presse : Financial Afrik, Sika Finance",
+    pays: "Côte d'Ivoire",
+    secteur: "Bâtiment industriel — construction d'une unité agro-industrielle de transformation de noix de cajou",
+    dateAnnonce: '2026-12-22',
+    resume: "Lors de sa 102e session ordinaire tenue à Lomé, le conseil d'administration de la BIDC a approuvé le 22 décembre 2026 un financement de 9,731 Md FCFA destiné à POMACI SA pour la réalisation d'une unité industrielle de transformation de noix de cajou à Sinématiali (environ 3000 emplois attendus) ; signal amont de futurs travaux de construction industrielle, aucun AO de travaux identifié à ce stade, durée et calendrier de construction non précisés par la BIDC.",
+    lien: 'https://www.financialafrik.com/2026/12/23/la-bidc-stimule-la-transformation-economique-de-lafrique-de-louest-a-travers-de-nouveaux-financements-dans-lenergie-lagro-industrie-et-le-secteur-prive/'
   }
 ];
