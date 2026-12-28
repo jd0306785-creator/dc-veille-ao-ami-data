@@ -2,7 +2,7 @@
 // bailleurs actifs, pas encore des AO/AMI formels. Synchronisé automatiquement (routine
 // quotidienne). Faits publics uniquement, résumés factuels.
 const SIGNAUX_META = {
-  derniereMiseAJour: '2026-12-26',
+  derniereMiseAJour: '2026-12-28',
   modeMiseAJour: 'automatique (routine quotidienne 7h)'
 };
 
@@ -156,16 +156,6 @@ const SIGNAUX = [
     dateAnnonce: '2026-07-23',
     resume: "Le gouvernement ivoirien a ratifié un prêt de 30 milliards FCFA accordé par la BOAD pour l'aménagement et le bitumage de l'axe routier Yabayo-Buyo, long de 60 km, dans le Sud-Ouest du pays.",
     lien: 'https://www.financialafrik.com/2026/07/23/la-cote-divoire-ratifie-un-pret-de-30-milliards-fcfa-de-la-boad-pour-laxe-yabayo-buyo/'
-  },
-  {
-    id: 'sig_boad_uemoa_juin_2026',
-    titre: "BOAD : 344,6 milliards FCFA de nouveaux financements approuvés pour l'UEMOA",
-    bailleurOuSource: 'BOAD',
-    pays: 'Zone UEMOA (dont Sénégal, Côte d’Ivoire, Bénin, Togo)',
-    secteur: 'Infrastructures multisectorielles',
-    dateAnnonce: '2026-06-27',
-    resume: "Lors de son conseil d'administration de juin 2026 tenu à Lomé, la BOAD a approuvé onze nouvelles opérations de financement pour un montant total de 344,577 milliards FCFA au profit des pays membres de l'UEMOA.",
-    lien: 'https://www.financialafrik.com/2026/06/27/boad-3446-milliards-fcfa-de-nouveaux-financements-pour-accelerer-la-transformation-de-luemoa/'
   },
   {
     id: 'sig_bm_senegal_220md_routes_rurales',
@@ -1156,5 +1146,15 @@ const SIGNAUX = [
     dateAnnonce: '2026-12-22',
     resume: "Lors de sa 102e session ordinaire tenue à Lomé, le conseil d'administration de la BIDC a approuvé le 22 décembre 2026 un financement de 9,731 Md FCFA destiné à POMACI SA pour la réalisation d'une unité industrielle de transformation de noix de cajou à Sinématiali (environ 3000 emplois attendus) ; signal amont de futurs travaux de construction industrielle, aucun AO de travaux identifié à ce stade, durée et calendrier de construction non précisés par la BIDC.",
     lien: 'https://www.financialafrik.com/2026/12/23/la-bidc-stimule-la-transformation-economique-de-lafrique-de-louest-a-travers-de-nouveaux-financements-dans-lenergie-lagro-industrie-et-le-secteur-prive/'
+  },
+  {
+    id: 'sig_ci_jica_carrefours_abidjan_phase2_pret_signature_dec2026',
+    titre: "Côte d'Ivoire : signature du prêt JICA pour la phase II du projet d'aménagement de trois carrefours à Abidjan (boulevard Koffi Gadeau)",
+    bailleurOuSource: 'JICA (Agence japonaise de coopération internationale) — communiqué JICA',
+    pays: "Côte d'Ivoire",
+    secteur: 'Génie civil / VRD — aménagement de carrefours urbains, désengorgement routier à Abidjan',
+    dateAnnonce: '2026-12-11',
+    resume: "Le 11 décembre 2026 à Abidjan, le ministre de l'Économie, des Finances et du Budget Adama Coulibaly et le représentant résident de la JICA Kato Koichi ont signé l'accord de prêt en yen pour la phase II du projet d'aménagement de trois carrefours dans le Grand Abidjan (boulevard Koffi Gadeau), visant à réduire la congestion routière ; ce financement fait suite à l'annonce du 4 novembre 2026 déjà suivie (nature don/prêt alors à confirmer) et confirme qu'il s'agit bien d'un prêt JICA — montant de cette phase II non précisé dans le communiqué consulté, aucun AO de travaux identifié à ce stade.",
+    lien: 'https://www.jica.go.jp/english/information/press/2026/20261124_12.html'
   }
 ];

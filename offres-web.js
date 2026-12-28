@@ -2,7 +2,7 @@
 // Fichier volontairement allégé : uniquement des faits publics (titre, client, pays,
 // type, tier, lien, échéance). Aucune analyse stratégique interne DC n'est publiée ici.
 const OFFRES_WEB_META = {
-  derniereMiseAJour: '2026-12-26',
+  derniereMiseAJour: '2026-12-28',
   modeMiseAJour: 'automatique (routine quotidienne 7h)'
 };
 
@@ -20,20 +20,6 @@ const OFFRES_WEB = [
     source: "AGEROUTE Sénégal — avis publié le 20/11/2026, relayé par l'agrégateur AllBusiness Africa",
     lien: 'https://allbusiness.africa/fr/tenders/construction-damenagements-connexes-salles-de-classe-poste-de-sante-marche-ptfm-etc-phase-2',
     deadline: '2027-01-07'
-  },
-  {
-    id: 'ao_senegal_humanappeal_wash_ecoles_2026',
-    titre: "Sénégal : Construction durable d'infrastructures WASH (eau, assainissement, hygiène) dans dix écoles de communautés vulnérables",
-    client: "Human Appeal Sénégal, réf. HA-SN/SN26-41501/2026-01",
-    type: 'AO',
-    secteur: "Bâtiment — construction de blocs sanitaires/points d'eau scolaires (lot combinant possiblement forages et pompage solaire, périmètre exact à confirmer dans le DAO)",
-    pays: 'Sénégal',
-    tier: 'A',
-    quickWin: true,
-    quickWinNote: "ONG internationale (ressources propres/donateurs, tier A) ; 10 écoles mais ouvrages simples et répétitifs, exécution probablement courte ; part exacte construction vs. forage/équipement et modalités de paiement non confirmées dans les sources consultées, à vérifier dans le DAO",
-    source: "Human Appeal Sénégal — avis relayé par l'agrégateur Biddetail",
-    lien: 'https://biddetail.com/latest-tenders/116055093$6919f65d-58c3-4a01-8b22-761b02d1a4ce',
-    deadline: '2026-12-28'
   },
   {
     id: 'ao_benin_maep_entrepots_agricoles_pdicva_2026',
