@@ -2,7 +2,7 @@
 // bailleurs actifs, pas encore des AO/AMI formels. Synchronisé automatiquement (routine
 // quotidienne). Faits publics uniquement, résumés factuels.
 const SIGNAUX_META = {
-  derniereMiseAJour: '2026-12-28',
+  derniereMiseAJour: '2027-01-02',
   modeMiseAJour: 'automatique (routine quotidienne 7h)'
 };
 
@@ -96,16 +96,6 @@ const SIGNAUX = [
     dateAnnonce: '2026-10-16',
     resume: "Le président de l'OFID et le ministre ivoirien du Plan et du Développement ont signé le 16 octobre 2026 à Bangkok, en marge des Assemblées annuelles FMI/Banque mondiale, un accord-cadre de partenariat pays prévoyant jusqu'à 500 millions USD (~297 milliards FCFA) de financements sur 2026-2029 pour des projets prioritaires du Plan national de développement 2026-2030, ciblant les infrastructures résilientes au changement climatique (énergie, eau, assainissement, transport, santé), avec en complément une enveloppe de dons pouvant atteindre 3 millions USD pour des études de faisabilité.",
     lien: 'https://www.sikafinance.com/marches/cote-divoire-le-fonds-de-lopep-prevoit-jusqua-500-millions-de-dollars-de-financements-sur-2026-2029_65013'
-  },
-  {
-    id: 'sig_mauritanie_nouakchott_phase2_ponts_voirie_ecoles',
-    titre: "Mauritanie : lancement de la phase 2 du programme de développement de Nouakchott (11,59 milliards MRU — ponts, voirie, écoles)",
-    bailleurOuSource: 'Gouvernement mauritanien (budget national)',
-    pays: 'Mauritanie',
-    secteur: 'Bâtiment / génie civil / VRD — ouvrages d\'art, voirie urbaine, établissements scolaires',
-    dateAnnonce: '2026-07-01',
-    resume: "Le gouvernement mauritanien a approuvé une deuxième phase du programme de développement de Nouakchott dotée de 11,59 milliards MRU (~289 M$), incluant la construction de 5 ponts aux points de congestion majeurs, l'aménagement de 67 km de voirie principale, la construction de 27 établissements scolaires (2 lycées, 7 collèges, 18 écoles primaires) et la mise à niveau d'infrastructures de santé, eau et électricité ; démarrage des travaux annoncé pour août 2026 sur une durée de 16 mois, projet distinct du programme Dakhlet Nouadhibou déjà suivi.",
-    lien: 'http://www.cridem.org/C_Info.php?article=794579'
   },
   {
     id: 'sig_ci_ppp_centrales_electriques_735mw',
@@ -1156,5 +1146,15 @@ const SIGNAUX = [
     dateAnnonce: '2026-12-11',
     resume: "Le 11 décembre 2026 à Abidjan, le ministre de l'Économie, des Finances et du Budget Adama Coulibaly et le représentant résident de la JICA Kato Koichi ont signé l'accord de prêt en yen pour la phase II du projet d'aménagement de trois carrefours dans le Grand Abidjan (boulevard Koffi Gadeau), visant à réduire la congestion routière ; ce financement fait suite à l'annonce du 4 novembre 2026 déjà suivie (nature don/prêt alors à confirmer) et confirme qu'il s'agit bien d'un prêt JICA — montant de cette phase II non précisé dans le communiqué consulté, aucun AO de travaux identifié à ce stade.",
     lien: 'https://www.jica.go.jp/english/information/press/2026/20261124_12.html'
+  },
+  {
+    id: 'sig_ci_bad_corridor_abidjan_lagos_maturation_dec2026',
+    titre: "Côte d'Ivoire : accélération de la maturation du tronçon ivoirien du corridor routier régional Abidjan-Lagos",
+    bailleurOuSource: 'Banque africaine de développement (BAD) — presse : Koaci',
+    pays: "Côte d'Ivoire",
+    secteur: 'Génie civil / VRD — corridor routier régional Abidjan-Lagos (1 028 km, 5 pays), tronçon ivoirien',
+    dateAnnonce: '2026-12-15',
+    resume: "Le 14 décembre 2026, le ministre ivoirien des Infrastructures Hien Yacouba Sié a reçu une délégation de la BAD, qui a confirmé l'inscription du tronçon ivoirien du corridor Abidjan-Lagos à son programme de travail 2027, avec un objectif de présentation au Conseil d'administration avant fin 2027 — signal amont de maturation d'un projet routier régional de grande ampleur, aucun AO de travaux identifié à ce stade.",
+    lien: 'https://www.koaci.com/article/2026/12/15/cote-divoire/societe/cote-divoire-infrastructure-routiere-vers-lacceleration-de-la-maturation-du-troncon-ivoirien-du-corridor-abidjan-lagos_203690.html'
   }
 ];
